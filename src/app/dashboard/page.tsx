@@ -1,9 +1,10 @@
 import React from 'react';
+import DashboardPage from './DashboardPage';
 
 const Dashboard = () => {
     return (
         <div>
-            Hel
+            <DashboardPage/>
         </div>
     );
 };

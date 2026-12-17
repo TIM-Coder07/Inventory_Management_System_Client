@@ -1,11 +1,12 @@
-
 import type { ReactNode } from "react";
+
 import AppSidebar from "@/components/Sidebar/AppSidebar";
-import DashboardNavbar from "@/components/Navbar/DashboardNavbar";
+
 import {
   SidebarInset,
   SidebarProvider,
 } from "@/components/ui/sidebar";
+import DashboardContent from "./DashboardContent";
 
 export default function DashboardLayout({
   children,
@@ -17,11 +18,9 @@ export default function DashboardLayout({
       <AppSidebar />
 
       <SidebarInset className="min-w-0">
-        <DashboardNavbar />
-
-        <main className="min-h-screen flex-1 p-6">
+        <DashboardContent>
           {children}
-        </main>
+        </DashboardContent>
       </SidebarInset>
     </SidebarProvider>
   );
